@@ -39,7 +39,7 @@ $sessionParams = [
 $session = new SessionCreate($sessionParams);
 
 // Send the request to the API
-$response = $this->rezdyAPI->availability->create($session);
+$response = $rezdyAPI->availability->create($session);
 
 // View the Response
 echo $response;
