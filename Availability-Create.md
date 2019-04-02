@@ -1,3 +1,4 @@
+### Purpose
 Creates a new session - creates availability for a specific start time. 
 
 Note: _Sessions can be created only for INVENTORY mode products._
