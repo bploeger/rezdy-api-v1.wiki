@@ -28,8 +28,8 @@ $rezdyAPI = new RezdyAPI('your api key');
 
 // Create the array of session update parameters 
 $sessionParams = [  
-   'sessionId' => 113576769
-   'seats' => '500' 
+   'sessionId' => 113576769,
+   'seats' => 500
 ];
 
 // Create the Session Update Request
