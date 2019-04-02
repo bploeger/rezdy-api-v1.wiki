@@ -1,4 +1,4 @@
-* [Installation](https://github.com/bploeger/rezdy-api-v1/wiki/Gettting-Started)
+* [Installation](https://github.com/bploeger/rezdy-api-v1/wiki/Installation)
 * Basic Usage
 * Services
 * Requests
