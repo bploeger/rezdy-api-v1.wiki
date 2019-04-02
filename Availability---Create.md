@@ -21,5 +21,25 @@ object: **Rezdy\Requests\SessionCreate** with errors
 
 ### Example
 ```php
-$rezdyApi->availability->create($request);
+use Rezdy\RezdyAPI;
+use Rezdy\Requests\SessionCreate;
+
+// Initialize the API
+$rezdyAPI = new RezdyAPI('your api key');
+
+// Set the array of session create parameters 
+$sessionParams = [  
+   'productCode'     => 'PVGRBY', 
+   'seats'           => '50',
+   'allDay'          => false,
+   'startTimeLocal'  => '2019-04-02 17:00:00'];         
+
+// Create the Session Create Request
+$session = new SessionCreate($sessionParams);
+
+// Send the request to the API
+$response = $this->rezdyAPI->availability->create($session);
+
+// View the Response
+echo $response;
 ```
