@@ -18,7 +18,7 @@ $searchParams =	[
 $search = new SimpleSearch($searchParams);
 
 // Send the request to the API
-$response = $this->rezdyAPI->customers->search($search);
+$response = $rezdyAPI->customers->search($search);
 
 // View the Response
 echo $response;
