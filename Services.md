@@ -1,0 +1,13 @@
+* Availability
+* Bookings
+* Categories
+* Companies
+* Customers
+* Extra
+* Manifest
+* PickupList
+* Products
+* Rates
+* Resources
+* RezdyConnect
+* Vouchers
