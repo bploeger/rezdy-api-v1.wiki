@@ -10,6 +10,6 @@ object: **Rezdy\Requests\SessionCreate**
 object: **Rezdy\Responses\ResponseStandard**
 
 ### Throws
-object: ****Rezdy\Requests\SessionCreate** with errors
+object: **Rezdy\Requests\SessionCreate** with errors
 
 ### Example
