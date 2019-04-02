@@ -38,7 +38,7 @@ $searchParams = [
 $search = new SessionSearch($searchParams);
 
 // Send the request to the API
-$response = $this->rezdyAPI->availability->search($search);
+$response = $rezdyAPI->availability->search($search);
 
 // View the Response
 echo $response;
