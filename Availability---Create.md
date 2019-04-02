@@ -2,8 +2,10 @@ Creates a new session - creates availability for a specific start time.
 
 Note: _Sessions can be created only for INVENTORY mode products._
 
-### ENDPOINT:
+### Basic Usage:
+```php
 $rezdyApi->availability->create($request)
+```
 
 ### Required Parameters
 object: **Rezdy\Requests\SessionCreate**
