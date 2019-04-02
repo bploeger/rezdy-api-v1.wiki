@@ -4,7 +4,7 @@ Note: _Sessions can be created only for INVENTORY mode products._
 
 ### Basic Usage:
 ```php
-$rezdyApi->availability->create($request)
+$rezdyApi->availability->create($request);
 ```
 
 ### Required Parameters
@@ -20,3 +20,6 @@ object: **Rezdy\Responses\ResponseStandard**
 object: **Rezdy\Requests\SessionCreate** with errors
 
 ### Example
+```php
+$rezdyApi->availability->create($request);
+```
