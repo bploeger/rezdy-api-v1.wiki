@@ -36,7 +36,6 @@ $sessionParams = [
 $session = new SessionUpdate($sessionParams);
 
 // Send the request to the API
-
 $response = $rezdyAPI->availability->update($session);
 
 // View the Response
