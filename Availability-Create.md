@@ -30,7 +30,7 @@ $rezdyAPI = new RezdyAPI('your api key');
 
 // Set the array of session create parameters 
 $sessionParams = [  
-   'productCode'     => 'PVGRBY', 
+   'productCode'     => 'P12345', 
    'seats'           => '50',
    'allDay'          => false,
    'startTimeLocal'  => '2019-04-02 17:00:00'];         
