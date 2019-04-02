@@ -9,16 +9,16 @@ $rezdyApi->availability->create($request);
 ```
 
 ### Required Parameters
-* object: **Rezdy\Requests\SessionCreate**
+* object: [**Rezdy\Requests\SessionCreate**](https://github.com/bploeger/rezdy-api-v1/wiki/Requests-SessionCreate)
 
 ### Optional Parameters
 * none
 
 ### Returns
-* object: **Rezdy\Responses\ResponseStandard**
+* object: [**Rezdy\Responses\ResponseStandard**](https://github.com/bploeger/rezdy-api-v1/wiki/Responses-ResponseStandard)
 
-### Throws
-* object: **Rezdy\Requests\SessionCreate** with errors
+### Throws (with errors)
+* object: [**Rezdy\Requests\SessionCreate**](https://github.com/bploeger/rezdy-api-v1/wiki/Requests-SessionCreate)
 
 ### Code Example
 ```php
