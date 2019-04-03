@@ -13,7 +13,12 @@ Implements: [**Rezdy\Requests\RequestInterface**](https://github.com/bploeger/re
 
 ### Optional properties and their required datatype
 * **allDay** (boolean)
-* **seats** (integer)
+* **endTime** (datetime)
+* **endTimeLocal** (datetime)
+* **startTime** (datetime)
+* **startTimeLocal** (datetime)
 
 ### Attachable Requests
 * [**Rezdy\Request\Objects\PriceOption**](https://github.com/bploeger/rezdy-api-v1/wiki/Requests-Objects-PriceOption)
+
+### Additional Methods
