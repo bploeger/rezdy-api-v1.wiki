@@ -18,7 +18,7 @@ $rezdyApi->customers->create($request);
 * [**Rezdy\Responses\ResponseStandard**](https://github.com/bploeger/rezdy-api-v1/wiki/Responses-ResponseStandard)
 
 ### Throws (with errors)
-* [**Rezdy\Requests\Booking**](https://github.com/bploeger/rezdy-api-v1/wiki/Requests-Booking)
+* [**Rezdy\Requests\Customer**](https://github.com/bploeger/rezdy-api-v1/wiki/Requests-Customer)
 
 ### Code Example
 ```php
