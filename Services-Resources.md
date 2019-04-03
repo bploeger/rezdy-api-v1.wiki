@@ -1,6 +1,6 @@
 [Services](https://github.com/bploeger/rezdy-api-v1/wiki/Services) \ Resources
 
-Performs all actions pertaining to booking Rezdy API Rate Resource Calls
+Performs all actions pertaining to booking Rezdy API Resource Service Calls
 
 ## Available Methods
 * [List](https://github.com/bploeger/rezdy-api-v1/wiki/Resources-List)
