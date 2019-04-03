@@ -1,4 +1,4 @@
-* [Availability](https://github.com/bploeger/rezdy-api-v1/wiki/Availability-Services)
+* [Availability](https://github.com/bploeger/rezdy-api-v1/wiki/Services-Availability)
 * Bookings
 * Categories
 * Companies
