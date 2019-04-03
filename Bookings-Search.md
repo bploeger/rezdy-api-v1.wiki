@@ -9,16 +9,16 @@ $rezdyApi->bookings->search($request);
 ```
 
 ### Required Parameters
-* object: [**Rezdy\Requests\BookingSearch**](https://github.com/bploeger/rezdy-api-v1/wiki/Requests-BookingSearch) $request
+* [**Rezdy\Requests\BookingSearch**](https://github.com/bploeger/rezdy-api-v1/wiki/Requests-BookingSearch): $request
 
 ### Optional Parameters
 * none
 
 ### Returns
-* object: [**Rezdy\Responses\ResponseList**](https://github.com/bploeger/rezdy-api-v1/wiki/Responses-ResponseList)
+* [**Rezdy\Responses\ResponseList**](https://github.com/bploeger/rezdy-api-v1/wiki/Responses-ResponseList)
 
 ### Throws (with errors)
-* object: [**Rezdy\Requests\BookingSearch**](https://github.com/bploeger/rezdy-api-v1/wiki/Requests-BookingSearch)
+* [**Rezdy\Requests\BookingSearch**](https://github.com/bploeger/rezdy-api-v1/wiki/Requests-BookingSearch)
 
 ### Code Example
 ```php
