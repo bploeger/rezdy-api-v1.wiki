@@ -34,7 +34,7 @@ $rezdyAPI = new RezdyAPI('your api key');
 $searchParams = [ 
    'search' => 'Trip',
    'limit' => 100,
-   'offset'   => 0 ];
+   'offset' => 0 ];
 
 // Create the SimpleSearch Request
 $search = new SimpleSearch($searchParams);  
