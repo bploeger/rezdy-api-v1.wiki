@@ -24,7 +24,7 @@ Attaches a request to a current request
 
 **Parameters**
 
-$data - _required_ (object Request)
+$data - (object Request)
 ### set($data, $key) 
 
 **Purpose**
@@ -33,9 +33,9 @@ Set a property on the request
 
 **Parameters**
 
-$data - _required_ (string or array)
+$data - (string or array)
 
-$key - optional (string)
+$key - _optional_ (string)
 
 ### toJSON() 
 
@@ -55,7 +55,11 @@ Returns the request as an array
 
 Returns errors as JSON string 
 
+### wasSuccessful() 
 
+**Purpose**
+
+Returns true is the request was successful
 
 
 
