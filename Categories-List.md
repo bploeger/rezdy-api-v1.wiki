@@ -9,16 +9,16 @@ $rezdyApi->categories->list($categoryId, $optionalSettings);
 ```
 
 ### Required Parameters
-* integer: $categoryId
+* **integer**: $categoryId
 
 ### Optional Parameters
-* array: $optionalSettings
+* **array**: $optionalSettings
 
 ### Returns
-* object: [**Rezdy\Responses\ResponseList**](https://github.com/bploeger/rezdy-api-v1/wiki/Responses-ResponseList)
+* [**Rezdy\Responses\ResponseList**](https://github.com/bploeger/rezdy-api-v1/wiki/Responses-ResponseList)
 
 ### Throws (with errors)
-* object: [**Rezdy\Requests\EmptyRequest**](https://github.com/bploeger/rezdy-api-v1/wiki/Requests-EmptyRequest)
+* [**Rezdy\Requests\EmptyRequest**](https://github.com/bploeger/rezdy-api-v1/wiki/Requests-EmptyRequest)
 
 ### Code Example
 ```php
