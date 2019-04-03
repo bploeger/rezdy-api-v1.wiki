@@ -11,7 +11,7 @@ $rezdyApi->availability->search($request);
 ```
 
 ### Required Parameters
-* object: [**Rezdy\Requests\SessionSearch**](https://github.com/bploeger/rezdy-api-v1/wiki/Requests-SessionSearch)
+* object: [**Rezdy\Requests\SessionSearch**](https://github.com/bploeger/rezdy-api-v1/wiki/Requests-SessionSearch) $request
 
 ### Optional Parameters
 * none
