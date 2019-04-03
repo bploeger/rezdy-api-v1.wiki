@@ -1,3 +1,5 @@
+[Services](https://github.com/bploeger/rezdy-api-v1/wiki/Services) \ Availability
+
 Performs all actions pertaining to the Rezdy API Availability Service Calls
 
 ## Available Methods
