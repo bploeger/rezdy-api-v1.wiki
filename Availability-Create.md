@@ -11,7 +11,7 @@ $rezdyApi->availability->create($request);
 ```
 
 ### Required Parameters
-* object: [**Rezdy\Requests\SessionCreate**](https://github.com/bploeger/rezdy-api-v1/wiki/Requests-SessionCreate)
+* object: [**Rezdy\Requests\SessionCreate**](https://github.com/bploeger/rezdy-api-v1/wiki/Requests-SessionCreate) $request
 
 ### Optional Parameters
 * none
