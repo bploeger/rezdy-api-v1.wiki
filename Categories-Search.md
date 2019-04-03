@@ -11,16 +11,16 @@ $rezdyApi->categories->search($request);
 ```
 
 ### Required Parameters
-* object: [**Rezdy\Requests\CategorySearch**](https://github.com/bploeger/rezdy-api-v1/wiki/Requests-CategorySearch) $request
+* [**Rezdy\Requests\CategorySearch**](https://github.com/bploeger/rezdy-api-v1/wiki/Requests-CategorySearch): $request
 
 ### Optional Parameters
 * none
 
 ### Returns
-* object: [**Rezdy\Responses\ResponseList**](https://github.com/bploeger/rezdy-api-v1/wiki/Responses-ResponseList)
+* [**Rezdy\Responses\ResponseList**](https://github.com/bploeger/rezdy-api-v1/wiki/Responses-ResponseList)
 
 ### Throws (with errors)
-* object: [**Rezdy\Requests\CategorySearch**](https://github.com/bploeger/rezdy-api-v1/wiki/Requests-CategorySearch)
+* [**Rezdy\Requests\CategorySearch**](https://github.com/bploeger/rezdy-api-v1/wiki/Requests-CategorySearch)
 
 ### Code Example
 ```php
