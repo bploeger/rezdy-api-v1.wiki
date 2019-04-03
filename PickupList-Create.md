@@ -17,7 +17,7 @@ $rezdyApi->pickupList->create($request);
 ### Returns
 * [**Rezdy\Responses\ResponseStandard**](https://github.com/bploeger/rezdy-api-v1/wiki/Responses-ResponseStandard)
 
-### Throws (with errors)
+### Throws
 * [**Rezdy\Requests\PickupList**](https://github.com/bploeger/rezdy-api-v1/wiki/Requests-PickupList)
 
 ### Code Example
