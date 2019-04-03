@@ -17,10 +17,13 @@ Implements: none
 
 ## Additional Methods
 ### set($data, $key) 
+
 **Purpose**
+
 Set a property on the request
 
 **Parameters**
+
 $data - _required_ (string or array)
 $key - optional (string)
 
