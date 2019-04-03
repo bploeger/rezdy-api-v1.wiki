@@ -9,7 +9,7 @@ $rezdyApi->categories->get($categoryId);
 ```
 
 ### Required Parameters
-* integer: $categoryId
+* **integer**: $categoryId
 
 ### Optional Parameters
 * none
