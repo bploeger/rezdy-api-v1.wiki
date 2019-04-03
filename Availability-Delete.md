@@ -9,16 +9,16 @@ $rezdyApi->availability->update($request);
 ```
 
 ### Required Parameters
-* integer: $sessionId
+* **integer**: $sessionId
 
 ### Optional Parameters
 * none
 
 ### Returns
-* object: [**Rezdy\Responses\ResponseStandard**](https://github.com/bploeger/rezdy-api-v1/wiki/Responses-ResponseStandard)
+* [**Rezdy\Responses\ResponseStandard**](https://github.com/bploeger/rezdy-api-v1/wiki/Responses-ResponseStandard)
 
 ### Throws (with errors)
-* object: [**Rezdy\Requests\EmptyRequest**](https://github.com/bploeger/rezdy-api-v1/wiki/Requests-EmptyRequest)
+* [**Rezdy\Requests\EmptyRequest**](https://github.com/bploeger/rezdy-api-v1/wiki/Requests-EmptyRequest)
 
 ### Code Example
 ```php
