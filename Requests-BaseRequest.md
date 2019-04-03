@@ -1,4 +1,5 @@
-# BaseRequest
+[Requests](https://github.com/bploeger/rezdy-api-v1/wiki/Requests) \ BaseRequest
+
 Sets the basic functionality of a request
 
 ## Related Classes
