@@ -1,3 +1,5 @@
+[Services](https://github.com/bploeger/rezdy-api-v1/wiki/Services) \ Bookings
+
 Performs all actions pertaining to the Rezdy API Booking Service Calls
 
 ## Available Methods
