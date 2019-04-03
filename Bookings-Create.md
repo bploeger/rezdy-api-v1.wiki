@@ -9,7 +9,7 @@ $rezdyApi->bookings->create($request);
 ```
 
 ### Required Parameters
-* object: [**Rezdy\Requests\Booking**](https://github.com/bploeger/rezdy-api-v1/wiki/Requests-Booking)
+* object: [**Rezdy\Requests\Booking**](https://github.com/bploeger/rezdy-api-v1/wiki/Requests-Booking) $request
 
 ### Optional Parameters
 * none
