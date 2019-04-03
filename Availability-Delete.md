@@ -5,7 +5,7 @@ Delete a single session.
 
 ### Basic Usage:
 ```php
-$rezdyApi->availability->update($request);
+$rezdyApi->availability->delete($request);
 ```
 
 ### Required Parameters
