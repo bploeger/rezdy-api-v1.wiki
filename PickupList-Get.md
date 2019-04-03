@@ -17,7 +17,7 @@ $rezdyApi->pickupList->get($pickupListId);
 ### Returns
 * [**Rezdy\Responses\ResponseStandard**](https://github.com/bploeger/rezdy-api-v1/wiki/Responses-ResponseStandard)
 
-### Throws (with errors)
+### Throws
 * [**Rezdy\Requests\EmptyRequest**](https://github.com/bploeger/rezdy-api-v1/wiki/Requests-EmptyRequest)
 
 ### Code Example
