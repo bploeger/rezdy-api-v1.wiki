@@ -1,4 +1,4 @@
-[Services](https://github.com/bploeger/rezdy-api-v1/wiki/Services) \ Availability \ Create
+[Services](https://github.com/bploeger/rezdy-api-v1/wiki/Services) \ [Availability](https://github.com/bploeger/rezdy-api-v1/wiki/Services-Availability) \ Create
 
 ### Purpose
 Creates a new session - creates availability for a specific start time. 
