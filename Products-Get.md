@@ -9,7 +9,7 @@ $rezdyApi->products->get($productCode);
 ```
 
 ### Required Parameters
-* **string**: $request
+* **string**: $productCode
 
 ### Optional Parameters
 * none
