@@ -11,16 +11,16 @@ $rezdyApi->availability->search($request);
 ```
 
 ### Required Parameters
-* object: [**Rezdy\Requests\SessionSearch**](https://github.com/bploeger/rezdy-api-v1/wiki/Requests-SessionSearch) $request
+* [**Rezdy\Requests\SessionSearch**](https://github.com/bploeger/rezdy-api-v1/wiki/Requests-SessionSearch): $request
 
 ### Optional Parameters
 * none
 
 ### Returns
-* object: [**Rezdy\Responses\ResponseList**](https://github.com/bploeger/rezdy-api-v1/wiki/Responses-ResponseList)
+* [**Rezdy\Responses\ResponseList**](https://github.com/bploeger/rezdy-api-v1/wiki/Responses-ResponseList)
 
 ### Throws (with errors)
-* object: [**Rezdy\Requests\SessionSearch**](https://github.com/bploeger/rezdy-api-v1/wiki/Requests-SessionSearch)
+* [**Rezdy\Requests\SessionSearch**](https://github.com/bploeger/rezdy-api-v1/wiki/Requests-SessionSearch)
 
 ### Code Example
 ```php
