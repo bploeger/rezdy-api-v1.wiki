@@ -30,7 +30,7 @@ $rezdyAPI = new RezdyAPI('your api key');
 
 $searchParams =	[
    'orderStatus' => 'CONFIRMED',
-   'productCode' => [ 'PA7WDT', 'PSSXXX' ],
+   'productCode' => [ 'P12345', 'P67890' ],
    'minTourStartTime' => '2019-03-26 00:00:00',
    'maxTourStartTime' => '2019-03-27 23:59:59' ];
 
