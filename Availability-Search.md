@@ -1,3 +1,5 @@
+[Services](https://github.com/bploeger/rezdy-api-v1/wiki/Services) \ [Availability](https://github.com/bploeger/rezdy-api-v1/wiki/Services-Availability) \ Search
+
 ### Purpose
 Load availability information for a specific date range.
 
