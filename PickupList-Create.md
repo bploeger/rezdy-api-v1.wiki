@@ -1,0 +1,56 @@
+[Services](https://github.com/bploeger/rezdy-api-v1/wiki/Services) \ [Customers](https://github.com/bploeger/rezdy-api-v1/wiki/Services-PickupList) \ Create
+
+### Purpose
+Creates a new pickup list 
+
+### Basic Usage:
+```php
+$rezdyApi->pickupList->create($request);
+```
+
+### Required Parameters
+* [**Rezdy\Requests\PickupList**](https://github.com/bploeger/rezdy-api-v1/wiki/Requests-PickupList): $request
+
+### Optional Parameters
+* none
+
+### Returns
+* [**Rezdy\Responses\ResponseStandard**](https://github.com/bploeger/rezdy-api-v1/wiki/Responses-ResponseStandard)
+
+### Throws (with errors)
+* [**Rezdy\Requests\PickupList**](https://github.com/bploeger/rezdy-api-v1/wiki/Requests-PickupList)
+
+### Code Example
+```php
+use Rezdy\RezdyAPI;
+use Rezdy\Requests\PickupList;
+use Rezdy\Requests\Objects\PickupLocation;
+
+// Initialize the API
+$rezdyAPI = new RezdyAPI('your api key');
+
+$pickupParams = [
+   'name' => 'Local Hotels',
+   'otherLocationInstructions' => 'Honk horn in front of each location' ];
+
+$locationParams = [
+   'locationName' => 'The Plaza',
+   'pickupInstructions' => 'Meet in lobby of the hotel',
+   'minutesPrior' => 30,
+   'address' => '768 5th Ave, New York, NY 10019'
+
+// Create a PickupList request
+$pickupList = new PickupList($pickupParams);
+
+// Create a PickupLocation request
+$pickupLocation = new PickupLocation($locationParams);
+
+// Attach the PickupLocation request to the PickupList request
+$pickupList->attach($pickuplocation);
+
+// Send the PickupList request to the API
+$response = $rezdyAPI->pickupList->create($pickupList);
+
+// View the response
+echo $response;
+```
