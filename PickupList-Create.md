@@ -1,4 +1,4 @@
-[Services](https://github.com/bploeger/rezdy-api-v1/wiki/Services) \ [Customers](https://github.com/bploeger/rezdy-api-v1/wiki/Services-PickupList) \ Create
+[Services](https://github.com/bploeger/rezdy-api-v1/wiki/Services) \ [PickupList](https://github.com/bploeger/rezdy-api-v1/wiki/Services-PickupList) \ Create
 
 ### Purpose
 Creates a new pickup list 
