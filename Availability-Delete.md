@@ -9,7 +9,7 @@ $rezdyApi->availability->update($request);
 ```
 
 ### Required Parameters
-* integer: $sessionId  - The availability sessionId 
+* integer: $sessionId
 
 ### Optional Parameters
 * none
