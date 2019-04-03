@@ -12,7 +12,7 @@ $rezdyApi->bookings->get($orderNumber, $request);
 
 ### Required Parameters
 * string: $orderNumber
-* object: [**Rezdy\Requests\Booking**](https://github.com/bploeger/rezdy-api-v1/wiki/Requests-Booking)
+* object: [**Rezdy\Requests\Booking**](https://github.com/bploeger/rezdy-api-v1/wiki/Requests-Booking) $request
 
 ### Optional Parameters
 * none
