@@ -11,16 +11,16 @@ $rezdyApi->bookings->cancel($orderNumber, $optionalSettings);
 ```
 
 ### Required Parameters
-* string: $orderNumber
+* **string**: $orderNumber
 
 ### Optional Parameters
-* array: $optionalSettings
+* **array**: $optionalSettings
 
 ### Returns
-* object: [**Rezdy\Responses\ResponseNoData**](https://github.com/bploeger/rezdy-api-v1/wiki/Responses-ResponseNoData)
+* [**Rezdy\Responses\ResponseNoData**](https://github.com/bploeger/rezdy-api-v1/wiki/Responses-ResponseNoData)
 
 ### Throws (with errors)
-* object: [**Rezdy\Requests\EmptyRequest**](https://github.com/bploeger/rezdy-api-v1/wiki/Requests-EmptyRequest)
+* [**Rezdy\Requests\EmptyRequest**](https://github.com/bploeger/rezdy-api-v1/wiki/Requests-EmptyRequest)
 
 ### Code Example
 ```php
