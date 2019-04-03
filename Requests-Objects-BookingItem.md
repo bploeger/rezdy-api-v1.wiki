@@ -22,7 +22,7 @@ Extends: [**Rezdy\Requests\BaseRequest**](https://github.com/bploeger/rezdy-api-
 * **transferTo** (string)
 
 ## Attachable Requests
-* [Rezdy\Requests\Objects\BookingExtra](https://github.com/bploeger/rezdy-api-v1/wiki/Requests-Objects-BookingExtra) 
+* [Rezdy\Requests\Extra](https://github.com/bploeger/rezdy-api-v1/wiki/Requests-Extra) 
 * [Rezdy\Requests\Objects\BookingItemQuantity](https://github.com/bploeger/rezdy-api-v1/wiki/Requests-Objects-BookingItemQuantity) 
 * [Rezdy\Requests\Objects\PickupLocation](https://github.com/bploeger/rezdy-api-v1/wiki/Requests-Objects-PickupLocation) 
 
