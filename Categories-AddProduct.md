@@ -9,17 +9,17 @@ $rezdyApi->categories->addProduct($categoryId, $productCode);
 ```
 
 ### Required Parameters
-* integer: $categoryId
-* string: $productCode
+* **integer**: $categoryId
+* **string**: $productCode
 
 ### Optional Parameters
 * none
 
 ### Returns
-* object: [**Rezdy\Responses\ResponseList**](https://github.com/bploeger/rezdy-api-v1/wiki/Responses-ResponseList)
+* [**Rezdy\Responses\ResponseList**](https://github.com/bploeger/rezdy-api-v1/wiki/Responses-ResponseList)
 
 ### Throws (with errors)
-* object: [**Rezdy\Requests\EmptyRequest**](https://github.com/bploeger/rezdy-api-v1/wiki/Requests-EmptyRequest)
+* [**Rezdy\Requests\EmptyRequest**](https://github.com/bploeger/rezdy-api-v1/wiki/Requests-EmptyRequest)
 
 ### Code Example
 ```php
