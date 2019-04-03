@@ -1,4 +1,4 @@
-[Services](https://github.com/bploeger/rezdy-api-v1/wiki/Services) \ [Resources](https://github.com/bploeger/rezdy-api-v1/wiki/Services-RezdyConnect) \ Get
+[Services](https://github.com/bploeger/rezdy-api-v1/wiki/Services) \ [RezdyConnect](https://github.com/bploeger/rezdy-api-v1/wiki/Services-RezdyConnect) \ Get
 
 ### Purpose
 Load an existing product's RezdyConnect settings.
