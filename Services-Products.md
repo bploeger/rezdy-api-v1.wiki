@@ -10,3 +10,8 @@ Performs all actions pertaining to booking Rezdy API Product Service Calls
 * [Search](https://github.com/bploeger/rezdy-api-v1/wiki/Products-Search)
 * [SearchMarketplace](https://github.com/bploeger/rezdy-api-v1/wiki/Products-SearchMarketplace)
 * [GetPickups](https://github.com/bploeger/rezdy-api-v1/wiki/Products-GetPickups)
+
+
+## Methods Not Implemented
+* AddImage
+* RemoveImage
