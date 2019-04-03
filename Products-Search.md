@@ -25,8 +25,7 @@ $rezdyApi->products->search($request);
 ### Code Example
 ```php
 use Rezdy\RezdyAPI;
-use Rezdy\Requests\ProductUpdate;
-use Rezdy\Requests\Objects\PriceOption;
+use Rezdy\Requests\SimpleSearch;
 
 // Initialize the API
 $rezdyAPI = new RezdyAPI('your api key');
