@@ -69,12 +69,12 @@ $booking->attach($item);
 // Attach the Customer request to the Booking request
 $booking->attach($customer);  
 
-// Turn off Notifications
+// Turn off customer notifications
 $booking->set(['sendNotifications' => false]);  
 
-// Send the request to the API
+// Send the Booking request to the API
 $response = $rezdyAPI->bookings->create($booking);
 
-// View the Response
+// View the response
 echo $response;
 ```
