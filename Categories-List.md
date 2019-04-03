@@ -5,7 +5,7 @@ Load all products within a category.
 
 ### Basic Usage:
 ```php
-$rezdyApi->categories->get($categoryId, $optionalSettings);
+$rezdyApi->categories->list($categoryId, $optionalSettings);
 ```
 
 ### Required Parameters
