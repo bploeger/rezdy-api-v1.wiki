@@ -3,7 +3,6 @@ Sets the basic functionality of a request
 
 ## Related Classes
 Extends: none
-Implements: none
 
 ## Required properties and their required datatype
 * none
