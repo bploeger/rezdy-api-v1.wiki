@@ -1,6 +1,5 @@
 [Services](https://github.com/bploeger/rezdy-api-v1/wiki/Services) \ [Availability](https://github.com/bploeger/rezdy-api-v1/wiki/Services-Availability) \ Create
 
-### Purpose
 Creates a new session - creates availability for a specific start time. 
 
 Note: _Sessions can be created only for INVENTORY mode products._
