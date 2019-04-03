@@ -27,7 +27,7 @@ use Rezdy\RezdyAPI;
 // Initialize the API
 $rezdyAPI = new RezdyAPI('your api key');
 
-$categoryId = 137258;
+$categoryId = 123456;
 
 // Send the request to the API
 $response = $rezdyAPI->categories->get($categoryId);
