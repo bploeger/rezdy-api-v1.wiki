@@ -1,3 +1,5 @@
+Services \ Availability \ Create
+
 ### Purpose
 Creates a new session - creates availability for a specific start time. 
 
