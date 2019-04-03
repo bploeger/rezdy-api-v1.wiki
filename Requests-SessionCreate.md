@@ -1,4 +1,5 @@
-# SessionCreate
+[Requests](https://github.com/bploeger/rezdy-api-v1/wiki/Requests) \ SessionCreate
+
 Creates and verifies the SessionCreate request
 
 ## Related Classes
