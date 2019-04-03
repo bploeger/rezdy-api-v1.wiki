@@ -4,7 +4,7 @@
 Extends: [**Rezdy\Requests\BaseRequest**](https://github.com/bploeger/rezdy-api-v1/wiki/Requests-BaseRequest) 
 
 ## Required properties and their required datatype
-* *none
+* none
 
 ## Optional properties and their required datatype
 * **comments** (string) 	
