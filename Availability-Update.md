@@ -9,7 +9,7 @@ $rezdyApi->availability->update($request);
 ```
 
 ### Required Parameters
-* object: [**Rezdy\Requests\SessionUpdate**](https://github.com/bploeger/rezdy-api-v1/wiki/Requests-SessionUpdate)
+* object: [**Rezdy\Requests\SessionUpdate**](https://github.com/bploeger/rezdy-api-v1/wiki/Requests-SessionUpdate) $request
 
 ### Optional Parameters
 * none
