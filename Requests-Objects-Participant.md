@@ -21,6 +21,6 @@ Adds a fields to the participant.
 
 **Parameters**
 
-$data - (mixed array|[Rezdy\Requests\Objects\Field](https://github.com/bploeger/rezdy-api-v1/wiki/Requests-Objects-Field))
+$data - (mixed array or [**Rezdy\Requests\Objects\Field**](https://github.com/bploeger/rezdy-api-v1/wiki/Requests-Objects-Field))
 
 ***
