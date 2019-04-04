@@ -43,7 +43,6 @@ Extends: [**Rezdy\Requests\BaseRequest**](https://github.com/bploeger/rezdy-api-
 * [Rezdy\Requests\Objects\BookingItem](https://github.com/bploeger/rezdy-api-v1/wiki/Requests-Objects-BookingItem)
 * [Rezdy\Requests\Objects\BookingPayment](https://github.com/bploeger/rezdy-api-v1/wiki/Requests-Objects-BookingPayment)
 * [Rezdy\Requests\Objects\BookingResellerUser](https://github.com/bploeger/rezdy-api-v1/wiki/Requests-Objects-BookingResellerUser)
-* [Rezdy\Requests\Objects\BookingVoucher](https://github.com/bploeger/rezdy-api-v1/wiki/Requests-Objects-BookingVoucher)
 * [Rezdy\Requests\Objects\CreatedBy](https://github.com/bploeger/rezdy-api-v1/wiki/Requests-Objects-CreatedBy)
 * [Rezdy\Requests\Objects\CreditCard](https://github.com/bploeger/rezdy-api-v1/wiki/Requests-Objects-CreditCard)
 * [Rezdy\Requests\Objects\Field](https://github.com/bploeger/rezdy-api-v1/wiki/Requests-Objects-Field)
