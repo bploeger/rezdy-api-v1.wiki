@@ -46,6 +46,7 @@ Extends: [**Rezdy\Requests\BaseRequest**](https://github.com/bploeger/rezdy-api-
 * [Rezdy\Requests\Objects\CreatedBy](https://github.com/bploeger/rezdy-api-v1/wiki/Requests-Objects-CreatedBy)
 * [Rezdy\Requests\Objects\CreditCard](https://github.com/bploeger/rezdy-api-v1/wiki/Requests-Objects-CreditCard)
 * [Rezdy\Requests\Objects\Field](https://github.com/bploeger/rezdy-api-v1/wiki/Requests-Objects-Field)
+* [Rezdy\Requests\Objects\Participant](https://github.com/bploeger/rezdy-api-v1/wiki/Requests-Objects-Participant)
 
 ## Additional Methods
 ### addVoucher($data) 
