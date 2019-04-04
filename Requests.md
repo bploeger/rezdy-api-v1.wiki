@@ -1,4 +1,4 @@
-* [OPTIONS](https://github.com/bploeger/rezdy-api-v1/wiki/Requests-Options)
+* [OBJECTS](https://github.com/bploeger/rezdy-api-v1/wiki/Requests-Objects)
 * [**BaseRequest**](https://github.com/bploeger/rezdy-api-v1/wiki/Requests-BaseRequest)
 * [**Booking**](https://github.com/bploeger/rezdy-api-v1/wiki/Requests-Booking)
 * [**BookingSearch**](https://github.com/bploeger/rezdy-api-v1/wiki/Requests-BookingSearch)
