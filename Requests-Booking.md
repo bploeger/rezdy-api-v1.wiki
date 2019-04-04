@@ -16,6 +16,7 @@ Extends: [**Rezdy\Requests\BaseRequest**](https://github.com/bploeger/rezdy-api-
 * **dateReconciled** (datetime)
 * **dateUpdated** (datetime)
 * **internalNotes** (string) 
+* **orderNumber** (string) 
 * **paymentOption** ([ONLINE_PAYMENT_OPTIONS](https://github.com/bploeger/rezdy-api-v1/wiki/ENUM-OnlinePaymentOptions))
 * **resellerAlias** (string) 
 * **resellerComents** (string) 
