@@ -15,7 +15,7 @@ Extends: [**Rezdy\Requests\BaseRequest**](https://github.com/bploeger/rezdy-api-
 * **quantity** (integer)
 
 ## Attachable Requests
-* [Rezdy\Requests\Extra](https://github.com/bploeger/rezdy-api-v1/wiki/Requests-ExtraImage) 
+* [Rezdy\Requests\ExtraImage](https://github.com/bploeger/rezdy-api-v1/wiki/Requests-ExtraImage) 
 
 ## Additional Methods
 * none
