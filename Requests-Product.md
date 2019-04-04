@@ -29,7 +29,7 @@ Extends: [**Rezdy\Requests\BaseRequest**](https://github.com/bploeger/rezdy-api-
 * **xeroAccount** (string)
 
 ## Attachable Requests
-* [**Rezdy\Requests\Objects\Extra**](https://github.com/bploeger/rezdy-api-v1/wiki/Requests-Extra) 
+* [**Rezdy\Requests\Extra**](https://github.com/bploeger/rezdy-api-v1/wiki/Requests-Extra) 
 * [**Rezdy\Requests\Objects\Field**](https://github.com/bploeger/rezdy-api-v1/wiki/Requests-Objects-Field) 
 * [**Rezdy\Requests\Objects\LocationAddress**](https://github.com/bploeger/rezdy-api-v1/wiki/Requests-Objects-LocationAddress) 
 * [**Rezdy\Requests\Objects\PriceOption**](https://github.com/bploeger/rezdy-api-v1/wiki/Requests-Objects-PriceOption) 
