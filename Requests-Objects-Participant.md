@@ -17,7 +17,7 @@ Extends: [**Rezdy\Requests\BaseRequest**](https://github.com/bploeger/rezdy-api-
 
 **Purpose**
 
-Adds a fields to the participant.
+Add field(s) to the participant.
 
 **Parameters**
 
