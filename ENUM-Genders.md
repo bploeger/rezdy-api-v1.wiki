@@ -1,4 +1,4 @@
-[Enumerated Lists](https://github.com/bploeger/rezdy-api-v1/wiki/ENUM) \ Gender
+[Enumerated Lists](https://github.com/bploeger/rezdy-api-v1/wiki/ENUM) \ Genders
 
 ## Acceptable Values
 * MALE
