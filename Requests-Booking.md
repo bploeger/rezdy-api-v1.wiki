@@ -48,4 +48,14 @@ Extends: [**Rezdy\Requests\BaseRequest**](https://github.com/bploeger/rezdy-api-
 * [Rezdy\Requests\Objects\Field](https://github.com/bploeger/rezdy-api-v1/wiki/Requests-Objects-Field)
 
 ## Additional Methods
-* none
+### addVoucher($data) 
+
+**Purpose**
+
+Adds a voucherCode to the booking.
+
+**Parameters**
+
+$data - (string)
+
+***
