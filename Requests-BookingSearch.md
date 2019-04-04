@@ -1,4 +1,4 @@
-[Requests](https://github.com/bploeger/rezdy-api-v1/wiki/Requests) \ BaseRequest
+[Requests](https://github.com/bploeger/rezdy-api-v1/wiki/Requests) \ BookingSearch
 
 Sets the basic functionality of a request
 
