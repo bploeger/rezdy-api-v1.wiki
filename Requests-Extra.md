@@ -15,9 +15,7 @@ Extends: [**Rezdy\Requests\BaseRequest**](https://github.com/bploeger/rezdy-api-
 * **quantity** (integer)
 
 ## Attachable Requests
-* [Rezdy\Requests\Extra](https://github.com/bploeger/rezdy-api-v1/wiki/Requests-Extra) 
-* [Rezdy\Requests\Objects\BookingItemQuantity](https://github.com/bploeger/rezdy-api-v1/wiki/Requests-Objects-BookingItemQuantity) 
-* [Rezdy\Requests\Objects\PickupLocation](https://github.com/bploeger/rezdy-api-v1/wiki/Requests-Objects-PickupLocation) 
+* [Rezdy\Requests\Extra](https://github.com/bploeger/rezdy-api-v1/wiki/Requests-ExtraImage) 
 
 ## Additional Methods
 * none
