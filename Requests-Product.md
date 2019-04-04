@@ -18,6 +18,7 @@ Extends: [**Rezdy\Requests\BaseRequest**](https://github.com/bploeger/rezdy-api-
 * **confirmMode** ([CONFIRM-MODES](https://github.com/bploeger/rezdy-api-v1/wiki/ENUM-ConfirmModes))
 * **confirmModeMinParticipants** (integer)
 * **internalCode** (string)
+* **languages** (array-of-strings)
 * **minimumNoticeMinutes** (integer)
 * **pickupId** (integer)
 * **quantityRequired** (boolean)
