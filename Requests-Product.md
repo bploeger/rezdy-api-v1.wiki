@@ -7,7 +7,7 @@ Extends: [**Rezdy\Requests\BaseRequest**](https://github.com/bploeger/rezdy-api-
 * **description** (string)
 * **durationMinutes** (integer)
 * **name** (string)
-* **productType** (string)
+* **productType** ([PRODUCT-TYPES](https://github.com/bploeger/rezdy-api-v1/wiki/ENUM-ProductTypes))
 * **shortDescription** (string)
 
 ## Optional properties and their required datatype
@@ -15,7 +15,7 @@ Extends: [**Rezdy\Requests\BaseRequest**](https://github.com/bploeger/rezdy-api-
 * **advertisedPrice** (float)
 * **bookingMode** ([BOOKING-MODES](https://github.com/bploeger/rezdy-api-v1/wiki/ENUM-BookingModes))
 * **charter** (boolean)
-* **confirmMode** (string)
+* **confirmMode** ([CONFIRM-MODES](https://github.com/bploeger/rezdy-api-v1/wiki/ENUM-ConfirmModes))
 * **confirmModeMinParticipants** (integer)
 * **internalCode** (string)
 * **minimumNoticeMinutes** (integer)
