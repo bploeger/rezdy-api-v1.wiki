@@ -13,7 +13,7 @@ Extends: [**Rezdy\Requests\BaseRequest**](https://github.com/bploeger/rezdy-api-
 ## Optional properties and their required datatype
 * **additionalInformation** (string)
 * **advertisedPrice** (float)
-* **bookingMode** (string)
+* **bookingMode** ([BOOKING-MODES](https://github.com/bploeger/rezdy-api-v1/wiki/ENUM-BookingModes))
 * **charter** (boolean)
 * **confirmMode** (string)
 * **confirmModeMinParticipants** (integer)
