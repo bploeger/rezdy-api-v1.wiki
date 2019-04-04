@@ -7,7 +7,7 @@ Extends: [**Rezdy\Requests\BaseRequest**](https://github.com/bploeger/rezdy-api-
 * none
 
 ## Optional properties and their required datatype
-* **fieldType** (string)
+* **fieldType** ([FIELD-TYPES](https://github.com/bploeger/rezdy-api-v1/wiki/ENUM-FieldTypes) )
 * **label** (string)
 * **listOptions** (string)
 * **requiredPerBooking** (boolean)
