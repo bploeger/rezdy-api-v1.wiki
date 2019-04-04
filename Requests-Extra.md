@@ -8,7 +8,7 @@ Extends: [**Rezdy\Requests\BaseRequest**](https://github.com/bploeger/rezdy-api-
 
 ## Optional properties and their required datatype
 * **description** (string)
-* **extraPriceType** (string)
+* **extraPriceType** ([EXTRA-PRICE-TYPE]((https://github.com/bploeger/rezdy-api-v1/wiki/ENUM-ExtraPriceType))
 * **id** (integer)
 * **name** (string)
 * **price** (float)
