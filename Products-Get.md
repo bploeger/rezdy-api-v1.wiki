@@ -18,7 +18,7 @@ $rezdyApi->products->get($productCode);
 * [**Rezdy\Responses\ResponseStandard**](https://github.com/bploeger/rezdy-api-v1/wiki/Responses-ResponseStandard)
 
 ### Throws
-* [**Rezdy\Requests\Product**](https://github.com/bploeger/rezdy-api-v1/wiki/Requests-Product)
+* [**Rezdy\Requests\EmptyRequest**](https://github.com/bploeger/rezdy-api-v1/wiki/Requests-EmptyRequest)
 
 ### Code Example
 ```php
