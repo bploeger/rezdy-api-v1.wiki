@@ -12,7 +12,6 @@
 * [**Product**](https://github.com/bploeger/rezdy-api-v1/wiki/Requests-Product)
 * [**ProductRate**](https://github.com/bploeger/rezdy-api-v1/wiki/Requests-ProductRate)
 * [**ProductUpdate**](https://github.com/bploeger/rezdy-api-v1/wiki/Requests-ProductUpdate)
-* [**RequestInterface**](https://github.com/bploeger/rezdy-api-v1/wiki/Requests-RequestInterface)
 * [**ResourceSessionSearch**](https://github.com/bploeger/rezdy-api-v1/wiki/Requests-ResourceSessionSearch)
 * [**SessionCreate**](https://github.com/bploeger/rezdy-api-v1/wiki/Requests-SessionCreate)
 * [**SessionResourceSearch**](https://github.com/bploeger/rezdy-api-v1/wiki/Requests-SessionResourceSearch)
