@@ -1,6 +1,6 @@
 * [BOOKING-MODES](https://github.com/bploeger/rezdy-api-v1/wiki/ENUM-BookingModes)
 * [CREDIT-CARD-TYPES](https://github.com/bploeger/rezdy-api-v1/wiki/ENUM-CreditCardTypes)
-* [COMMISSION-TYPES](https://github.com/bploeger/rezdy-api-v1/wiki/ENUM-CommissionTypes)
+* [COMMISSION-TYPE](https://github.com/bploeger/rezdy-api-v1/wiki/ENUM-CommissionType)
 * [CONFIRM-MODES](https://github.com/bploeger/rezdy-api-v1/wiki/ENUM-ConfirmModes)
 * [CURRENCY-TYPES](https://github.com/bploeger/rezdy-api-v1/wiki/ENUM-CurrencyTypes)
 * [EXTRA-PRICE-TYPES](https://github.com/bploeger/rezdy-api-v1/wiki/ENUM-ExtraPriceTypes)
