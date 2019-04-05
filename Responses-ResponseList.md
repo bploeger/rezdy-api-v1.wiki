@@ -1,6 +1,4 @@
-[Responses](https://github.com/bploeger/rezdy-api-v1/wiki/Responses) \ ResponseStandard
-
-Sets the basic functionality of a response
+[Responses](https://github.com/bploeger/rezdy-api-v1/wiki/Responses) \ ResponseList
 
 ## Related Classes
 Extends: [**Rezdy\Responses\BaseRequest**](https://github.com/bploeger/rezdy-api-v1/wiki/Responses-BaseRequest)
