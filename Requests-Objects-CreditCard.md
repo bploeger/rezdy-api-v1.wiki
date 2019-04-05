@@ -11,7 +11,7 @@ Extends: [**Rezdy\Requests\BaseRequest**](https://github.com/bploeger/rezdy-api-
 * **cardNumber** (string)
 * **cardSecurityNumber** (string)
 * **cardToken** (string)
-* **cardType** (string)
+* **cardType** ([CREDIT-CARD-TYPES](https://github.com/bploeger/rezdy-api-v1/wiki/ENUM-CreditCardTypes))
 * **expiryMonth** (string)
 * **expiryYear** (string)
 
