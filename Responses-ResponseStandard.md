@@ -3,7 +3,7 @@
 Sets the basic functionality of a response
 
 ## Related Classes
-Extends: none
+Extends: [**Rezdy\Responses\BaseRequest**](https://github.com/bploeger/rezdy-api-v1/wiki/Responses-BaseRequest)
 
 ## Additional Methods
 ### toRequest() 
